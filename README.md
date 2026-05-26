@@ -24,6 +24,8 @@ The goal of this project is to clean, analyze, and build a predictive regression
    - استخراج وتوليد ميزات جديدة من نصوص المحركات المعقدة وتحويلها لخصائص واضحة مثل (V6 أو Turbo).
 5. **Preprocessing (المعالجة المسبقة):** Applied Label Encoding and One-Hot Encoding to categorical variables.
    - ترميز البيانات النصية وتحويلها إلى أرقام يفهمها النموذج باستخدام التقنيات القياسية.
+<img width="776" height="683" alt="image" src="https://github.com/user-attachments/assets/ef9317f0-b741-4cab-a414-bb17dd0eaf81" />
+<img width="1040" height="630" alt="image" src="https://github.com/user-attachments/assets/b1bce235-089e-499a-bf76-d85e40e9fa50" />
 
 ---
 
@@ -41,6 +43,7 @@ We trained and evaluated **Linear Regression** and **Random Forest Regressor** m
 The **Random Forest Regressor** outperformed Linear Regression, successfully explaining approximately **72.7%** of the variation in used car prices.
 
 تفوق نموذج **Random Forest Regressor** بشكل واضح، حيث تمكن من تفسير **72.7%** من التغيرات والاختلافات في أسعار السيارات المستعملة، مما يثبت قدرته العالية على التنبؤ الدقيق.
+<img width="880" height="630" alt="image" src="https://github.com/user-attachments/assets/64a15668-ddf1-4f8c-9c2b-ab0957a0e820" />
 
 ---
 
