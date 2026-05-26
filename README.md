@@ -1,6 +1,6 @@
 # 🚗 Used Car Price Prediction (Regression Analysis) | مشروع توقع أسعار السيارات المستعملة
 
-An End-to-End Machine Learning project built during the AI Bootcamp to predict used car prices based on features like brand, model, mileage, and engine characteristics.
+An End-to-End Machine Learning project built during the AI Bootcamp to predict used car prices based on features like brand, model, mileage, and engine characteristics.                                                                                                              
 مشروع متكامل في التعلم الآلي (Machine Learning) تم بناءه خلال المعسكر التقني لتوقع أسعار السيارات المستعملة بناءً على مواصفاتها مثل الشركة، الموديل، الممشى، ونوع المحرك.
 
 ---
