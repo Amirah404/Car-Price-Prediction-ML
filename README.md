@@ -1,6 +1,7 @@
 # 🚗 Used Car Price Prediction (Regression Analysis) | مشروع توقع أسعار السيارات المستعملة
 
 An End-to-End Machine Learning project built during the AI Bootcamp to predict used car prices based on features like brand, model, mileage, and engine characteristics.
+
 مشروع متكامل في التعلم الآلي (Machine Learning) تم بناءه خلال المعسكر التقني لتوقع أسعار السيارات المستعملة بناءً على مواصفاتها مثل الشركة، الموديل، الممشى، ونوع المحرك.
 
 ---
@@ -38,6 +39,7 @@ The goal of this project is to clean, analyze, and build a predictive regression
 ## 📊 Model Evaluation & Results | تقييم النماذج والنتائج
 
 We trained and evaluated **Linear Regression** and **Random Forest Regressor** models. The performance metrics on the test set were:
+
 قمنا بتدريب وتقييم نموذجين: **الانحدار الخطي (Linear Regression)** و **الغابة العشوائية (Random Forest)**. وكانت النتائج كالتالي:
 
 | Model | R-squared ($R^2$) | RMSE | النموذج |
@@ -47,6 +49,7 @@ We trained and evaluated **Linear Regression** and **Random Forest Regressor** m
 
 ### ✨ Conclusion | الخلاصة
 The **Random Forest Regressor** outperformed Linear Regression, successfully explaining approximately **72.7%** of the variation in used car prices.
+
 تفوق نموذج **الغابة العشوائية (Random Forest)** بشكل واضح، حيث استطاع تفسير **72.7%** من المتغيرات المؤثرة في أسعار السيارات المستعملة، مما يثبت قدرته العالية على التنبؤ الدقيق.
 
 ---
